@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nest - A calm, reliable tool for organizing tasks and schedules.">
+    <title>Nest | Organize Your Life</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="assets/logo.png" alt="Nest Logo" class="logo">
+            <span class="brand-name">NEST</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#about">About</a>
+            <a href="#pricing">Plans</a>
+            <a href="#team">Team</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle dark mode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="cta-button nav-btn" id="nav-get-started-btn">Get Started</button>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero-container">
+        <div class="hero-content">
+            <h1 class="hero-title">Comfort.<br>Organization.<br>Safety.</h1>
+            <p class="hero-description">
+                Like everything has its place. Nest is your calm, reliable, and easy-to-use tool for organizing tasks and schedules.
+            </p>
+            <button class="cta-button primary-btn" id="enter-app-btn">
+                Enter Web App <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number">2M+</span>
+                    <span class="stat-text">Organized Tasks</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4.9/5</span>
+                    <span class="stat-text">User Rating</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="banner-wrapper">
+                <img src="assets/banner.png" alt="Organized Workspace 3D" class="hero-banner">
+                <div class="floating-card card-1">
+                    <i class="fa-solid fa-check-circle"></i>
+                    <span>Task completed</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fa-solid fa-calendar-alt"></i>
+                    <span>Meeting scheduled</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Objective Section -->
+    <section class="objective-section" id="about">
+        <div class="objective-content">
+            <h2>Our Main Objective</h2>
+            <p class="objective-text">
+                To make everyday life simpler with a calm, reliable, and easy-to-use tool for organizing tasks and schedules.
+            </p>
+            <div class="values-grid">
+                <div class="value-card">
+                    <i class="fa-solid fa-leaf icon-primary"></i>
+                    <h3>Intuitive</h3>
+                    <p>Easy to use from day one. No learning curve required.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fa-solid fa-layer-group icon-secondary"></i>
+                    <h3>Organized</h3>
+                    <p>Keep your life perfectly structured and easy to manage.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fa-solid fa-spa icon-neutral"></i>
+                    <h3>Stress-Free</h3>
+                    <p>Reduces stress, saves time, and boosts your productivity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="section-header">
+            <h2>Select Your Nesting Plan</h2>
+            <p>Unlock features tailored to your needs. Upgrade anytime.</p>
+        </div>
+        <div class="pricing-grid">
+            <!-- Free Plan -->
+            <div class="pricing-card">
+                <div class="plan-header">
+                    <h3>Nest Free</h3>
+                    <div class="plan-price">$0<span>/mo</span></div>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fa-solid fa-check"></i> Cozy Dashboard Widget</li>
+                    <li><i class="fa-solid fa-check"></i> Standard Task Board</li>
+                    <li><i class="fa-solid fa-check"></i> Pomodoro Focus Timer</li>
+                    <li class="disabled"><i class="fa-solid fa-xmark"></i> Advanced Timers (Stopwatch/Custom)</li>
+                    <li class="disabled"><i class="fa-solid fa-xmark"></i> Habits Tracker (Last 7 Days)</li>
+                    <li class="disabled"><i class="fa-solid fa-xmark"></i> Calendar Events Scheduler</li>
+                </ul>
+                <button class="cta-button primary-btn plan-btn" data-plan="Free">Get Started</button>
+            </div>
+            <!-- Premium Plan -->
+            <div class="pricing-card popular">
+                <div class="popular-badge">Most Popular</div>
+                <div class="plan-header">
+                    <h3>Cozy Premium</h3>
+                    <div class="plan-price">$5<span>/mo</span></div>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fa-solid fa-check"></i> Cozy Dashboard Widget</li>
+                    <li><i class="fa-solid fa-check"></i> Standard Task Board</li>
+                    <li><i class="fa-solid fa-check"></i> Pomodoro Focus Timer</li>
+                    <li><i class="fa-solid fa-check"></i> Advanced Timers (Stopwatch/Custom)</li>
+                    <li><i class="fa-solid fa-check"></i> Habits Tracker (Last 7 Days)</li>
+                    <li class="disabled"><i class="fa-solid fa-xmark"></i> Calendar Events Scheduler</li>
+                </ul>
+                <button class="cta-button primary-btn plan-btn" data-plan="Premium">Upgrade Now</button>
+            </div>
+            <!-- Pro Plan -->
+            <div class="pricing-card">
+                <div class="plan-header">
+                    <h3>Nest Pro</h3>
+                    <div class="plan-price">$12<span>/mo</span></div>
+                </div>
+                <ul class="plan-features">
+                    <li><i class="fa-solid fa-check"></i> Cozy Dashboard Widget</li>
+                    <li><i class="fa-solid fa-check"></i> Standard Task Board</li>
+                    <li><i class="fa-solid fa-check"></i> Pomodoro Focus Timer</li>
+                    <li><i class="fa-solid fa-check"></i> Advanced Timers (Stopwatch/Custom)</li>
+                    <li><i class="fa-solid fa-check"></i> Habits Tracker (Last 7 Days)</li>
+                    <li><i class="fa-solid fa-check"></i> Calendar Events Scheduler</li>
+                </ul>
+                <button class="cta-button primary-btn plan-btn" data-plan="Pro">Go Pro</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team / Features Section -->
+    <section class="team-section" id="team">
+        <div class="section-header">
+            <h2>Built by Organizers, for Organizers</h2>
+            <p>Meet the minds behind Nest.</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-member">
+                <div class="avatar-container">
+                    <img src="assets/avatar1.png" alt="Tomas Fernandez" class="avatar">
+                </div>
+                <h4>Tomas Fernandez</h4>
+                <p>Lead Developer</p>
+            </div>
+            <div class="team-member">
+                <div class="avatar-container">
+                    <img src="assets/avatar2.png" alt="Bautista Baldassin" class="avatar">
+                </div>
+                <h4>Bautista Baldassin</h4>
+                <p>UX Designer</p>
+            </div>
+            <div class="team-member">
+                <div class="avatar-container">
+                    <img src="assets/avatar3.png" alt="Francisco Naddeo" class="avatar">
+                </div>
+                <h4>Francisco Naddeo</h4>
+                <p>Product Manager</p>
+            </div>
+            <div class="team-member">
+                <div class="avatar-container">
+                    <img src="assets/avatar4.png" alt="Alessio Pedreti" class="avatar">
+                </div>
+                <h4>Alessio Pedreti</h4>
+                <p>Systems Engineer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="assets/logo.png" alt="Nest Logo" class="footer-logo">
+                <span class="brand-name">NEST</span>
+            </div>
+            <p class="footer-tagline">Everything has its place.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nest. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Web Application Dashboard Overlay -->
+    <div id="web-app" class="web-app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="app-sidebar">
+            <div class="sidebar-header">
+                <img src="assets/logo.png" alt="Nest Logo" class="sidebar-logo">
+                <span class="brand-name">NEST</span>
+            </div>
+            <nav class="sidebar-menu">
+                <button class="menu-item active" data-view="dashboard">
+                    <i class="fa-solid fa-house"></i> <span>Dashboard</span>
+                </button>
+                <button class="menu-item" data-view="calendar">
+                    <i class="fa-solid fa-calendar-days"></i> <span>Calendar</span>
+                </button>
+                <button class="menu-item" data-view="timers">
+                    <i class="fa-solid fa-stopwatch"></i> <span>Timers</span>
+                </button>
+                <button class="menu-item" data-view="tasks">
+                    <i class="fa-solid fa-list-check"></i> <span>Tasks</span>
+                </button>
+                <button class="menu-item" data-view="habits">
+                    <i class="fa-solid fa-check-double"></i> <span>Habits</span>
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="menu-item exit-btn" id="exit-app-btn">
+                    <i class="fa-solid fa-right-from-bracket"></i> <span>Exit App</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard View Panel -->
+        <main class="app-content">
+            <!-- App Header -->
+            <header class="app-header">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <button class="menu-toggle-btn" id="sidebar-toggle-btn" aria-label="Toggle Sidebar">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <h1 id="view-title">Dashboard</h1>
+                </div>
+                <div class="app-header-right">
+                    <button class="theme-toggle" id="app-theme-toggle-btn" aria-label="Toggle dark mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <div class="date-widget" id="header-date">Monday, June 15</div>
+                    <div class="user-info-badge" style="display: flex; align-items: center; gap: 12px; border-left: 1px solid var(--color-border); padding-left: 15px;">
+                        <div class="user-details-text" style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px;">
+                            <span id="user-display-name" style="font-weight: 600; font-size: 0.95rem;">Operator</span>
+                            <span id="user-plan-badge" class="task-badge badge-work" style="font-size: 0.7rem; padding: 2px 8px;">Free Plan</span>
+                        </div>
+                        <div class="user-profile">
+                            <img id="user-display-avatar" src="assets/avatar1.png" alt="User Profile" class="avatar-small">
+                        </div>
+                        <button class="btn-icon" id="logout-btn" title="Log Out" style="width: 34px; height: 34px; color: #e07a5f; border-color: rgba(224,122,95,0.2);"><i class="fa-solid fa-power-off"></i></button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- 1. DASHBOARD VIEW -->
+            <div class="view-panel" id="dashboard-view">
+                <div class="widgets-grid">
+                    <!-- Welcome Widget -->
+                    <div class="widget-card greeting-card">
+                        <h2>Welcome back, Nestmate!</h2>
+                        <p>Your peaceful spot for productivity is set up. Here's a quick look at your day.</p>
+                    </div>
+
+                    <!-- Calming Quote Widget -->
+                    <div class="widget-card quote-widget">
+                        <p class="quote-text" id="dashboard-quote">"Simplicity is the ultimate sophistication."</p>
+                        <span class="quote-author" id="dashboard-quote-author">Leonardo da Vinci</span>
+                    </div>
+
+                    <!-- Timers Widget -->
+                    <div class="widget-card">
+                        <h3><i class="fa-solid fa-clock"></i> Quick Pomodoro</h3>
+                        <div style="display: flex; flex-direction: column; align-items: center; gap: 15px; text-align: center; margin-top: 10px;">
+                            <div style="font-size: 2.2rem; font-weight: 700; color: var(--color-primary-dark);" id="dash-timer-display">25:00</div>
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted);" id="dash-timer-status">Ready to Focus</p>
+                            <button class="btn-primary-small" id="dash-timer-btn" style="width: 120px;">Start Focus</button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Tasks Widget -->
+                    <div class="widget-card">
+                        <h3><i class="fa-solid fa-square-check"></i> Today's Key Tasks</h3>
+                        <ul class="dashboard-list" id="dash-tasks-list">
+                            <!-- Populated dynamically -->
+                            <li class="dashboard-list-item" style="color: var(--color-text-muted); font-size: 0.95rem; justify-content: center;">
+                                No pending tasks for today.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Habits Widget -->
+                    <div class="widget-card" style="grid-column: span 2;">
+                        <h3><i class="fa-solid fa-fire"></i> Habits Check-in</h3>
+                        <div id="dash-habits-container">
+                            <!-- Dynamically loaded list of habits for simple checks -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. CALENDAR VIEW -->
+            <div class="view-panel hidden" id="calendar-view" style="position: relative;">
+                <!-- Lock Screen Overlay -->
+                <div class="feature-lock-overlay hidden" id="calendar-lock">
+                    <div class="lock-card">
+                        <i class="fa-solid fa-lock lock-icon"></i>
+                        <h3>Nest Pro Feature</h3>
+                        <p>Calendar event scheduling is exclusive to Nest Pro members. Keep your calendar structured and synched.</p>
+                        <button class="btn-primary-small upgrade-trigger-btn" data-target-plan="Pro">Upgrade to Pro ($12/mo)</button>
+                    </div>
+                </div>
+                
+                <div class="calendar-view-container">
+                    <!-- Main Calendar Component -->
+                    <div class="calendar-main">
+                        <div class="calendar-header">
+                            <span class="calendar-title" id="calendar-month-year">June 2026</span>
+                            <div class="calendar-controls">
+                                <button class="btn-icon" id="prev-month-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="btn-icon" id="next-month-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="calendar-grid">
+                            <div class="calendar-days-header">
+                                <div>Su</div><div>Mo</div><div>Tu</div><div>We</div><div>Th</div><div>Fr</div><div>Sa</div>
+                            </div>
+                            <div class="calendar-days-grid" id="calendar-days-container">
+                                <!-- Days loaded dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Event Panel sidebar -->
+                    <div class="calendar-events-panel">
+                        <h3 class="events-list-title" id="selected-date-title">Events for June 15, 2026</h3>
+                        <div class="events-list" id="day-events-list">
+                            <!-- Events loaded dynamically -->
+                        </div>
+                        
+                        <div class="add-event-form">
+                            <h4 style="margin-top: 15px; margin-bottom: 5px;">Add New Event</h4>
+                            <input type="text" class="input-style" id="event-title-input" placeholder="Event Title...">
+                            <input type="time" class="input-style" id="event-time-input">
+                            <button class="btn-primary-small" id="add-event-submit">Add Event</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. TIMERS VIEW -->
+            <div class="view-panel hidden" id="timers-view">
+                <div class="timers-tabs">
+                    <button class="tab-btn active" data-timer="pomodoro">Pomodoro</button>
+                    <button class="tab-btn" data-timer="stopwatch">Stopwatch</button>
+                    <button class="tab-btn" data-timer="countdown">Timer</button>
+                </div>
+
+                <!-- Pomodoro Panel -->
+                <div class="timer-panel" id="pomodoro-panel">
+                    <div class="timer-visual-container">
+                        <svg class="timer-svg" viewBox="0 0 100 100">
+                            <circle class="timer-circle-bg" cx="50" cy="50" r="45" />
+                            <circle class="timer-circle-progress" id="pomo-progress" cx="50" cy="50" r="45" stroke-dasharray="283" stroke-dashoffset="0" />
+                        </svg>
+                        <div class="timer-display" id="pomo-time">25:00</div>
+                    </div>
+                    <div class="timer-state-lbl" id="pomo-mode">Focus Time</div>
+                    <div class="timer-controls-row" style="margin-top: 30px;">
+                        <button class="timer-btn btn-start" id="pomo-start">Start</button>
+                        <button class="timer-btn btn-reset" id="pomo-reset">Reset</button>
+                    </div>
+                </div>
+
+                <!-- Stopwatch Panel -->
+                <div class="timer-panel hidden" id="stopwatch-panel" style="position: relative;">
+                    <!-- Lock Screen Overlay -->
+                    <div class="feature-lock-overlay hidden" id="stopwatch-lock">
+                        <div class="lock-card">
+                            <i class="fa-solid fa-lock lock-icon"></i>
+                            <h3>Cozy Premium Feature</h3>
+                            <p>Advanced Stopwatch counting and lap logging is a Premium feature.</p>
+                            <button class="btn-primary-small upgrade-trigger-btn" data-target-plan="Premium">Upgrade Plan</button>
+                        </div>
+                    </div>
+                    <div class="timer-visual-container">
+                        <svg class="timer-svg" viewBox="0 0 100 100">
+                            <circle class="timer-circle-bg" cx="50" cy="50" r="45" />
+                            <circle class="timer-circle-progress" id="stopwatch-progress" cx="50" cy="50" r="45" stroke-dasharray="283" stroke-dashoffset="0" />
+                        </svg>
+                        <div class="timer-display" id="stopwatch-time">00:00.00</div>
+                    </div>
+                    <div class="timer-controls-row">
+                        <button class="timer-btn btn-start" id="stopwatch-start">Start</button>
+                        <button class="timer-btn btn-pause hidden" id="stopwatch-pause">Pause</button>
+                        <button class="timer-btn btn-reset" id="stopwatch-reset">Reset</button>
+                        <button class="timer-btn btn-reset" id="stopwatch-lap-btn" style="border-color: var(--color-primary); color: var(--color-primary-dark);">Lap</button>
+                    </div>
+                    <div class="stopwatch-laps" id="stopwatch-laps-container">
+                        <!-- Lap items loaded dynamically -->
+                    </div>
+                </div>
+
+                <!-- Countdown Timer Panel -->
+                <div class="timer-panel hidden" id="countdown-panel" style="position: relative;">
+                    <!-- Lock Screen Overlay -->
+                    <div class="feature-lock-overlay hidden" id="countdown-lock">
+                        <div class="lock-card">
+                            <i class="fa-solid fa-lock lock-icon"></i>
+                            <h3>Cozy Premium Feature</h3>
+                            <p>Custom countdown timer presets are a Premium feature.</p>
+                            <button class="btn-primary-small upgrade-trigger-btn" data-target-plan="Premium">Upgrade Plan</button>
+                        </div>
+                    </div>
+                    <div class="countdown-input-block" id="countdown-pickers">
+                        <input type="number" class="input-style" id="countdown-hours" placeholder="HH" min="0" max="23" value="0">
+                        <span style="font-size: 1.5rem; align-self: center;">:</span>
+                        <input type="number" class="input-style" id="countdown-minutes" placeholder="MM" min="0" max="59" value="10">
+                        <span style="font-size: 1.5rem; align-self: center;">:</span>
+                        <input type="number" class="input-style" id="countdown-seconds" placeholder="SS" min="0" max="59" value="0">
+                    </div>
+                    <div class="timer-visual-container">
+                        <svg class="timer-svg" viewBox="0 0 100 100">
+                            <circle class="timer-circle-bg" cx="50" cy="50" r="45" />
+                            <circle class="timer-circle-progress" id="countdown-progress" cx="50" cy="50" r="45" stroke-dasharray="283" stroke-dashoffset="0" />
+                        </svg>
+                        <div class="timer-display" id="countdown-time">10:00</div>
+                    </div>
+                    <div class="timer-controls-row">
+                        <button class="timer-btn btn-start" id="countdown-start">Start</button>
+                        <button class="timer-btn btn-reset" id="countdown-reset">Reset</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. TASKS VIEW -->
+            <div class="view-panel hidden" id="tasks-view">
+                <div class="tasks-layout">
+                    <!-- Tasks Main -->
+                    <div class="tasks-main">
+                        <div class="task-form">
+                            <input type="text" class="input-style" id="task-input" placeholder="Type a task here...">
+                            <select class="task-category-select" id="task-category">
+                                <option value="work">Work</option>
+                                <option value="personal">Personal</option>
+                                <option value="habits">Habits</option>
+                            </select>
+                            <button class="btn-primary-small" id="add-task-btn" style="padding: 12px 25px;"><i class="fa-solid fa-plus"></i> Add</button>
+                        </div>
+                        
+                        <div class="tasks-list-container" id="tasks-list">
+                            <!-- Tasks loaded dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Tasks Stats Sidebar -->
+                    <div class="tasks-stats">
+                        <h3>Task Overview</h3>
+                        <div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: 500;">
+                                <span>Progress</span>
+                                <span id="tasks-progress-text">0% Completed</span>
+                            </div>
+                            <div class="task-progress-bar-container">
+                                <div class="task-progress-bar" id="tasks-progress-bar"></div>
+                            </div>
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 15px; border-top: 1px solid var(--color-border); padding-top: 20px;">
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="color: var(--color-text-muted);">Total Tasks:</span>
+                                <strong id="total-tasks-count">0</strong>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="color: var(--color-text-muted);">Completed Tasks:</span>
+                                <strong id="completed-tasks-count" style="color: var(--color-secondary);">0</strong>
+                            </div>
+                            <div style="display: flex; justify-content: space-between;">
+                                <span style="color: var(--color-text-muted);">Pending Tasks:</span>
+                                <strong id="pending-tasks-count" style="color: var(--color-primary-dark);">0</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. HABITS VIEW -->
+            <div class="view-panel hidden" id="habits-view" style="position: relative;">
+                <!-- Lock Screen Overlay -->
+                <div class="feature-lock-overlay hidden" id="habits-lock">
+                    <div class="lock-card">
+                        <i class="fa-solid fa-lock lock-icon"></i>
+                        <h3>Cozy Premium Feature</h3>
+                        <p>Weekly habit streak tracking is available on Cozy Premium and Nest Pro plans. Build better routines today.</p>
+                        <button class="btn-primary-small upgrade-trigger-btn" data-target-plan="Premium">Unlock Habits ($5/mo)</button>
+                    </div>
+                </div>
+                <div class="habits-container">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                        <h3 style="margin-bottom: 0; color: var(--color-secondary);"><i class="fa-solid fa-calendar-check"></i> Habits Tracker (Last 7 Days)</h3>
+                        <div style="display: flex; gap: 10px;">
+                            <input type="text" class="input-style" id="new-habit-input" placeholder="New Habit..." style="padding: 8px 15px;">
+                            <button class="btn-primary-small" id="add-habit-btn" style="padding: 8px 18px;">Add Habit</button>
+                        </div>
+                    </div>
+
+                    <div class="habits-table-header" id="habits-table-header">
+                        <div>Habit</div>
+                        <!-- Loaded dynamically based on last 7 days -->
+                    </div>
+
+                    <div id="habits-list-container">
+                        <!-- Habits loaded dynamically -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Auth Modal Overlay -->
+    <div id="auth-modal" class="auth-modal-overlay hidden">
+        <div class="auth-card">
+            <button class="auth-close-btn" id="auth-close-btn" aria-label="Close auth modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="auth-tab-login">Login</button>
+                <button class="auth-tab" id="auth-tab-register">Register</button>
+            </div>
+            
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form">
+                <h2>Welcome Back</h2>
+                <p>Log in to access your personal workspace.</p>
+                <div class="form-group">
+                    <label for="login-username">Username</label>
+                    <input type="text" id="login-username" class="input-style" required placeholder="Enter username...">
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" class="input-style" required placeholder="Enter password...">
+                </div>
+                <button type="submit" class="btn-primary-small" style="margin-top: 15px; padding: 14px;">Log In</button>
+                <div id="login-error" class="auth-error-msg hidden"></div>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="auth-form hidden">
+                <h2>Create Account</h2>
+                <p>Join Nest and set up your personal space.</p>
+                <div class="form-group">
+                    <label for="register-username">Username</label>
+                    <input type="text" id="register-username" class="input-style" required placeholder="Choose username...">
+                </div>
+                <div class="form-group">
+                    <label for="register-password">Password</label>
+                    <input type="password" id="register-password" class="input-style" required placeholder="Choose password...">
+                </div>
+                <div class="form-group">
+                    <label for="register-plan">Select Plan</label>
+                    <select id="register-plan" class="task-category-select" style="width: 100%;">
+                        <option value="Free">Nest Free ($0/mo)</option>
+                        <option value="Premium">Cozy Premium ($5/mo)</option>
+                        <option value="Pro">Nest Pro ($12/mo)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary-small" style="margin-top: 15px; padding: 14px;">Sign Up</button>
+                <div id="register-error" class="auth-error-msg hidden"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
